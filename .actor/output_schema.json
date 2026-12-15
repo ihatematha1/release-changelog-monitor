@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output",
+  "description": "Validated GitHub Releases and SaaS RSS/Atom changelog entries plus the run summary.",
+  "type": "object",
+  "properties": {
+    "releases": {
+      "type": "string",
+      "title": "Releases & Changelogs",
+      "description": "Structured release and changelog items with LLM-ready Markdown.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "Target count, total pushed items, and any per-source fetch errors.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}
