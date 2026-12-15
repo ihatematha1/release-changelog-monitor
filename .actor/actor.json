@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "release-changelog-monitor",
+  "title": "SaaS & GitHub Release / Changelog Monitor (MCP-Ready)",
+  "description": "Monitors public GitHub Releases and RSS/Atom SaaS changelogs, returning clean structured JSON and Markdown diff-ready items for AI agents (MCP), PMs, and dependency trackers.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "payPerEvent": "./pay_per_event.json",
+  "dockerfile": "../Dockerfile"
+}
