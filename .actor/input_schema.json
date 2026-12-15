@@ -1,0 +1,51 @@
+{
+  "title": "SaaS & GitHub Release / Changelog Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "targets": {
+      "title": "Targets (GitHub owner/repo, GitHub URL, or RSS/Atom URL)",
+      "type": "array",
+      "description": "List of GitHub repositories (e.g. 'apify/apify-sdk-js') or direct public RSS/Atom changelog URLs.",
+      "editor": "stringList",
+      "prefill": [
+        "apify/apify-sdk-js",
+        "vercel/next.js"
+      ],
+      "default": [
+        "apify/apify-sdk-js",
+        "vercel/next.js"
+      ]
+    },
+    "sinceDays": {
+      "title": "Lookback Window (Days)",
+      "type": "integer",
+      "description": "Only return releases published within the last N days (0 = no date filter).",
+      "default": 30,
+      "minimum": 0,
+      "maximum": 3650
+    },
+    "maxItemsPerSource": {
+      "title": "Max Items Per Source",
+      "type": "integer",
+      "description": "Maximum number of validated release items to emit per target source.",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "keywords": {
+      "title": "Keyword Filter (Optional)",
+      "type": "array",
+      "description": "Case-insensitive keywords. If provided, only items matching at least one keyword in title, version, or body are kept.",
+      "editor": "stringList",
+      "default": []
+    },
+    "includeBodyMarkdown": {
+      "title": "Include Body Markdown",
+      "type": "boolean",
+      "description": "Include clean LLM-ready Markdown release notes in each output item.",
+      "default": true
+    }
+  },
+  "required": ["targets"]
+}

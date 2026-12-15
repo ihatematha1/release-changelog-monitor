@@ -1,0 +1,12 @@
+{
+  "actor-start": {
+    "eventTitle": "Actor start",
+    "eventDescription": "Charged once per Actor run initialization.",
+    "eventPriceUsd": 0.001
+  },
+  "release-item": {
+    "eventTitle": "Validated release/changelog item",
+    "eventDescription": "Charged per validated, non-empty release or changelog entry pushed to the dataset.",
+    "eventPriceUsd": 0.002
+  }
+}

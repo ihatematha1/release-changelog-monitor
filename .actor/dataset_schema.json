@@ -1,0 +1,32 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Releases & Changelogs",
+      "transformation": {
+        "fields": [
+          "source",
+          "sourceType",
+          "version",
+          "title",
+          "publishedAt",
+          "url",
+          "summary"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": { "label": "Source", "format": "text" },
+          "sourceType": { "label": "Type", "format": "text" },
+          "version": { "label": "Version", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "publishedAt": { "label": "Published", "format": "date" },
+          "url": { "label": "URL", "format": "link" },
+          "summary": { "label": "Summary", "format": "text" }
+        }
+      }
+    }
+  }
+}
